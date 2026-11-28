@@ -2,9 +2,9 @@
 
 Minimal demonstration code for the manuscript *"A Neural Pre-Selection-Assisted MOEA/D-DE for
 Multi-Objective Fast Charging Optimization of Lithium-Ion Batteries Under a Lithium Plating
-Constraint"* (under review).
+Constraint"* (for review).
 
-> **Status and licence.** The manuscript is under review. Until the article is published,
+> **Status and licence.** Until the article is published,
 > this repository may be viewed for the purpose of peer review only; the code and data may
 > not be used, copied, modified, or distributed (see `LICENSE`). Upon publication, the
 > repository will be released under the MIT License.
