@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+# run outputs (the committed sample outputs live in examples/)
+/output*/
+/protocol*.png
+/fig4_comparison.png

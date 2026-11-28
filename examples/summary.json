@@ -1,0 +1,30 @@
+{
+ "method": "NPS-MOEA/D-DE",
+ "ambient_c": 25.0,
+ "budget": 300,
+ "seed": 31,
+ "n_simulations": 300,
+ "n_feasible": 136,
+ "front_size": 22,
+ "wall_s": 267.5,
+ "best_feasible_time_s": 1924.13,
+ "best_feasible_dT_k": 19.406,
+ "best_protocol_C": [
+  1.7261,
+  1.9568,
+  1.1906,
+  1.3498,
+  0.9371
+ ],
+ "hv_final": 0.98213,
+ "hv_normalisation": {
+  "ideal": [
+   1924.1278993229878,
+   2.563188212031946
+  ],
+  "span": [
+   8904.367607880773,
+   16.842828197009794
+  ]
+ }
+}
