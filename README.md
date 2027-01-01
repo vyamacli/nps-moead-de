@@ -1,13 +1,11 @@
 # NPS-MOEA/D-DE for multi-objective fast charging of a lithium-ion cell
 
-Minimal demonstration code for the manuscript *"A Neural Pre-Selection-Assisted MOEA/D-DE for
+Minimal demonstration code for the article *"A Neural Pre-Selection-Assisted MOEA/D-DE for
 Multi-Objective Fast Charging Optimization of Lithium-Ion Batteries Under a Lithium Plating
-Constraint"* (for review).
+Constraint"*, published in *Biomimetics* **2027**, *12*(1), 22:
+https://www.mdpi.com/2313-7673/12/1/22
 
-> **Status and licence.** Until the article is published,
-> this repository may be viewed for the purpose of peer review only; the code and data may
-> not be used, copied, modified, or distributed (see `LICENSE`). Upon publication, the
-> repository will be released under the MIT License.
+> **Licence.** This repository is released under the MIT License (see `LICENSE`).
 
 **What this repository is:** a minimal implementation of the method. It runs the proposed
 optimiser (or plain MOEA/D-DE) on the five-stage constant-current charging problem with
@@ -135,4 +133,8 @@ simulations, 30 seeds).
 
 ## Citation
 
-To be added after publication.
+If you use this code, please cite:
+
+Yamaçlı, V. A Neural Pre-Selection-Assisted MOEA/D-DE for Multi-Objective Fast Charging
+Optimization of Lithium-Ion Batteries Under a Lithium Plating Constraint. *Biomimetics* **2027**,
+*12*(1), 22. https://www.mdpi.com/2313-7673/12/1/22
