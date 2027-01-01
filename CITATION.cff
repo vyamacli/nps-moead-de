@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "NPS-MOEA/D-DE for multi-objective fast charging of a lithium-ion cell"
+type: software
+authors:
+  - family-names: "Yamaçlı"
+    given-names: "Volkan"
+repository-code: "https://github.com/vyamacli/nps-moead-de"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Yamaçlı"
+      given-names: "Volkan"
+  title: "A Neural Pre-Selection-Assisted MOEA/D-DE for Multi-Objective Fast Charging Optimization of Lithium-Ion Batteries Under a Lithium Plating Constraint"
+  journal: "Biomimetics"
+  year: 2027
+  volume: 12
+  issue: 1
+  start: 22
+  doi: "10.3390/biomimetics0004778578"
+  url: "https://www.mdpi.com/2313-7673/12/1/22"
