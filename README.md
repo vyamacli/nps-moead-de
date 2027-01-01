@@ -16,6 +16,14 @@ suites, the statistical analysis, the network training code and the per-run reco
 the study are not included. The full code and the per-run records of the study are
 available from the author on request.
 
+## Citation
+
+If you use this code, please cite:
+
+Yamaçlı, V. A Neural Pre-Selection-Assisted MOEA/D-DE for Multi-Objective Fast Charging
+Optimization of Lithium-Ion Batteries Under a Lithium Plating Constraint. *Biomimetics* **2027**,
+*12*(1), 22. https://www.mdpi.com/2313-7673/12/1/22
+
 ## Problem
 
 * Cell: LG M50 21700 (NMC811 / graphite-SiOx, 5 Ah), PyBaMM parameter set `OKane2022`.
@@ -130,11 +138,3 @@ simulations, 30 seeds).
   environment variable `PYBAMM_DISABLE_TELEMETRY=true` to switch it off.
 * Results depend slightly on the PyBaMM / SUNDIALS build; use the versions in
   `requirements.txt` to reproduce the sample outputs.
-
-## Citation
-
-If you use this code, please cite:
-
-Yamaçlı, V. A Neural Pre-Selection-Assisted MOEA/D-DE for Multi-Objective Fast Charging
-Optimization of Lithium-Ion Batteries Under a Lithium Plating Constraint. *Biomimetics* **2027**,
-*12*(1), 22. https://www.mdpi.com/2313-7673/12/1/22
